@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pembelajaran Database untuk siswa kelas XI Rekayasa Perangkat Lunak.">
+  <title>Website materi database</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#beranda" aria-label="Database Learning beranda">
+      <span class="brand-mark">DB</span>
+      <span><b>Database</b><small>LEARNING • XI RPL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a class="nav-link active" href="#beranda">Beranda</a>
+      <a class="nav-link" href="#delapan-materi">8 Materi</a>
+      <a class="nav-link" href="#sql">Contoh SQL</a>
+      <a class="nav-link" href="#kuis">Kuis</a>
+      <a class="nav-cta" href="#materi">Mulai Belajar <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> MATERI PEMBELAJARAN </div>
+        <h1>Kenali Data.<br><span>Kelola dengan</span><br>Lebih Cerdas.</h1>
+        <p class="hero-desc">Pelajari dasar-dasar database, cara menyimpan dan mengelola informasi, hingga mengenal perintah SQL yang sering digunakan dalam pengembangan aplikasi.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#materi">Jelajahi Materi <span>→</span></a>
+          <a class="button secondary" href="#sql">Lihat contoh SQL</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✦</span> belajar database dari dasar, selangkah demi selangkah.
+        </div>
+    </section>
+
+    <section class="section-wrap intro-section" id="materi">
+      <div class="section-heading">
+        <div><div class="eyebrow">MATERI UTAMA</div><h2>Dasar-Dasar <span>Database</span></h2></div>
+        <p>Database membantu kita menyimpan informasi secara teratur sehingga data lebih mudah dicari, diperbarui, dan dikelola.</p>
+      </div>
+
+      <div class="definition-grid">
+        <article class="definition-card">
+          <div ></div><h3>Apa itu Database?</h3>
+          <p>Database atau basis data adalah kumpulan data yang disimpan secara terstruktur di dalam komputer agar dapat diakses, dikelola, dan diperbarui dengan mudah.</p>
+          <span class="card-index">01 / PENGERTIAN</span>
+        </article>
+        <article class="definition-card">
+          <div ></div><h3>Apa itu DBMS?</h3>
+          <p>DBMS (Database Management System) adalah perangkat lunak untuk membuat, mengatur, memelihara, dan mengakses database.</p>
+          <span class="card-index">02 / SISTEM</span>
+        </article>
+        <article class="definition-card">
+          <div ></div><h3>Mengapa Penting?</h3>
+          <p>Database membuat penyimpanan data lebih terorganisasi, mengurangi pengulangan, memudahkan pencarian, serta membantu menjaga konsistensi data.</p>
+          <span class="card-index">03 / MANFAAT</span>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section-wrap lessons-section" id="delapan-materi">
+      <div class="section-heading">
+        <div><div class="eyebrow">8 MATERI PEMBELAJARAN</div><h2>Pelajari Database <span>Lebih Lengkap</span></h2></div>
+        <p>Delapan materi inti berikut disusun dari pengenalan database hingga praktik operasi SQL dasar. Klik setiap materi untuk membaca penjelasannya.</p>
+      </div>
+      <div class="lesson-list">
+        <details class="lesson-item" open>
+          <summary><span class="lesson-no">01</span><span class="lesson-title">Introduction to Database <small>Pengenalan Database</small></span><span class="lesson-plus">click</span></summary>
+          <div class="lesson-body">
+            <p><b>Database</b> atau basis data adalah kumpulan data yang disimpan secara terstruktur sehingga dapat dicari, dikelola, dan diperbarui dengan mudah. Contohnya adalah data siswa di sekolah, data barang di toko, dan data pelanggan pada aplikasi.</p>
+            <h4>Tujuan penggunaan database</h4>
+            <ul><li>Menyimpan data secara terorganisasi.</li><li>Memudahkan pencarian dan pembaruan informasi.</li><li>Mengurangi pengulangan data yang tidak diperlukan.</li><li>Membantu menjaga keamanan dan konsistensi data.</li></ul>
+            <div class="lesson-example"><b>Contoh:</b> Sekolah menggunakan database untuk menyimpan NIS, nama siswa, kelas, alamat, dan data nilai.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">02</span><span class="lesson-title">Database Management System (DBMS) <small>Sistem Pengelola Database</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p><b>DBMS</b> adalah perangkat lunak yang digunakan untuk membuat, menyimpan, mengatur, mengubah, dan mengambil data dari database. DBMS menjadi penghubung antara pengguna atau aplikasi dengan database.</p>
+            <h4>Fungsi DBMS</h4>
+            <ul><li>Membuat dan mengelola struktur database.</li><li>Menambah, membaca, mengubah, dan menghapus data.</li><li>Mengatur hak akses pengguna.</li><li>Membantu menjaga keamanan, integritas, dan pencadangan data.</li></ul>
+            <div class="lesson-example"><b>Contoh DBMS:</b> MySQL, PostgreSQL, SQLite, Microsoft SQL Server, dan Oracle Database.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">03</span><span class="lesson-title">Tables, Records, and Fields <small>Tabel, Record, dan Field</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p>Dalam database relasional, data umumnya disusun dalam bentuk tabel.</p>
+            <ul><li><b>Table (Tabel):</b> tempat menyimpan kumpulan data dengan topik tertentu, misalnya tabel siswa.</li><li><b>Record (Baris):</b> satu kumpulan informasi lengkap dalam tabel. Satu baris dapat mewakili satu siswa.</li><li><b>Field (Kolom):</b> bagian yang menunjukkan jenis informasi, misalnya id_siswa, nama, dan kelas.</li></ul>
+            <div class="lesson-example"><b>Contoh tabel siswa:</b><br>Kolom: id_siswa | nama | kelas<br>Record: 001 | Andi | XI RPL<br>Record: 002 | Siti | XI RPL</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">04</span><span class="lesson-title">Primary Key and Foreign Key <small>Kunci Utama dan Kunci Tamu</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p><b>Primary Key</b> adalah field yang digunakan sebagai identitas unik setiap record dalam tabel. Nilainya tidak boleh sama dan tidak boleh kosong (NULL).</p>
+            <p><b>Foreign Key</b> adalah field pada suatu tabel yang merujuk ke primary key pada tabel lain. Foreign key membantu menghubungkan data antartabel.</p>
+            <div class="lesson-example"><b>Contoh:</b> Tabel siswa memiliki id_siswa sebagai Primary Key. Tabel nilai memiliki id_nilai sebagai Primary Key dan id_siswa sebagai Foreign Key yang merujuk ke tabel siswa.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">05</span><span class="lesson-title">Database Relationships <small>Relasi Antar Tabel</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p>Database relationship adalah hubungan antara tabel-tabel dalam database. Relasi membantu menggabungkan informasi yang disimpan secara terpisah.</p>
+            <ul><li><b>One-to-One (1:1):</b> satu record pada tabel pertama berhubungan dengan satu record pada tabel kedua.</li><li><b>One-to-Many (1:N):</b> satu record pada tabel pertama dapat berhubungan dengan banyak record pada tabel kedua.</li><li><b>Many-to-Many (M:N):</b> banyak record pada satu tabel dapat berhubungan dengan banyak record pada tabel lain. Biasanya digunakan tabel penghubung.</li></ul>
+            <div class="lesson-example"><b>Contoh 1:N:</b> Satu siswa dapat memiliki beberapa record nilai, sedangkan setiap record nilai terkait dengan satu siswa.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">06</span><span class="lesson-title">Entity Relationship Diagram (ERD) <small>Diagram Hubungan Entitas</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p><b>ERD</b> adalah diagram yang digunakan untuk merancang struktur database dan menunjukkan hubungan antarentitas sebelum database dibuat.</p>
+            <h4>Komponen ERD</h4>
+            <ul><li><b>Entity:</b> objek yang datanya disimpan, misalnya Siswa, Guru, atau Buku.</li><li><b>Attribute:</b> informasi yang menjelaskan entitas, misalnya nama dan tanggal_lahir.</li><li><b>Relationship:</b> hubungan antara dua atau lebih entitas.</li><li><b>Cardinality:</b> menunjukkan jumlah hubungan, seperti 1:1, 1:N, atau M:N.</li></ul>
+            <div class="lesson-example"><b>Contoh rancangan:</b> Entitas SISWA terhubung dengan entitas NILAI melalui atribut id_siswa. Hubungannya adalah satu siswa dapat mempunyai banyak data nilai.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">07</span><span class="lesson-title">SQL Fundamentals <small>Dasar-Dasar SQL</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p><b>SQL (Structured Query Language)</b> adalah bahasa yang digunakan untuk berkomunikasi dengan database relasional. SQL dapat digunakan untuk membuat struktur database dan mengelola isi tabel.</p>
+            <h4>Kelompok perintah SQL</h4>
+            <ul><li><b>DDL (Data Definition Language):</b> mengatur struktur database, misalnya CREATE, ALTER, dan DROP.</li><li><b>DML (Data Manipulation Language):</b> mengelola isi data, misalnya INSERT, UPDATE, dan DELETE.</li><li><b>DQL (Data Query Language):</b> mengambil data, terutama menggunakan SELECT.</li><li><b>DCL (Data Control Language):</b> mengatur hak akses, misalnya GRANT dan REVOKE.</li></ul>
+            <div class="lesson-example"><b>Catatan:</b> SQL memiliki aturan penulisan. Nama perintah biasanya ditulis dengan huruf kapital agar mudah dibaca, tetapi banyak DBMS tidak mewajibkan huruf kapital.</div>
+          </div>
+        </details>
+        <details class="lesson-item">
+          <summary><span class="lesson-no">08</span><span class="lesson-title">Basic SQL Operations <small>Operasi SQL Dasar</small></span><span class="lesson-plus">＋</span></summary>
+          <div class="lesson-body">
+            <p>Berikut beberapa operasi SQL dasar yang sering digunakan saat mengelola database.</p>
+            <div class="operation-list">
+              <div><b>CREATE TABLE</b><code>CREATE TABLE siswa (<br>  id_siswa INT PRIMARY KEY,<br>  nama VARCHAR(100),<br>  kelas VARCHAR(20)<br>);</code><small>Membuat tabel baru.</small></div>
+              <div><b>INSERT</b><code>INSERT INTO siswa<br>(id_siswa, nama, kelas)<br>VALUES (1, 'Andi', 'XI RPL');</code><small>Menambahkan record baru.</small></div>
+              <div><b>SELECT</b><code>SELECT * FROM siswa;</code><small>Menampilkan seluruh data dari tabel siswa.</small></div>
+              <div><b>UPDATE</b><code>UPDATE siswa<br>SET kelas = 'XII RPL'<br>WHERE id_siswa = 1;</code><small>Memperbarui data tertentu. WHERE menentukan baris yang diubah.</small></div>
+              <div><b>DELETE</b><code>DELETE FROM siswa<br>WHERE id_siswa = 1;</code><small>Menghapus record tertentu. Pastikan kondisi WHERE sudah benar.</small></div>
+            </div>
+            <div class="lesson-example"><b>Tips:</b> Biasakan memeriksa data dan kondisi WHERE sebelum menjalankan UPDATE atau DELETE agar tidak mengubah atau menghapus baris yang salah.</div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="dark-section">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <div><div class="eyebrow">KENALI KOMPONENNYA</div><h2>Bagian dalam <span>Database</span></h2></div>
+          <p>Dalam database relasional, data disusun ke dalam tabel yang terdiri dari kolom dan baris.</p>
+        </div>
+        <div class="table-explain">
+          <div class="table-copy">
+            <div class="component"><span class="component-number">01</span><div><h3>Tabel (Table)</h3><p>Tempat menyimpan data dengan topik tertentu, misalnya tabel siswa atau tabel kelas.</p></div></div>
+            <div class="component"><span class="component-number">02</span><div><h3>Kolom (Field)</h3><p>Atribut atau jenis informasi yang disimpan, seperti nama, alamat, dan tanggal lahir.</p></div></div>
+            <div class="component"><span class="component-number">03</span><div><h3>Baris (Record)</h3><p>Satu kumpulan data lengkap untuk satu objek, misalnya informasi milik seorang siswa.</p></div></div>
+            <div class="component"><span class="component-number">04</span><div><h3>Primary Key</h3><p>Kolom yang nilainya unik untuk membedakan setiap record di dalam tabel.</p></div></div>
+          </div>
+          <div class="table-demo">
+            <div class="demo-window">
+              <div class="window-top"><span></span><span></span><span></span><small>database_siswa • siswa</small></div>
+              <div class="table-label">TABEL SISWA <span>● LIVE EXAMPLE</span></div>
+              <table>
+                <thead><tr><th>id_siswa <i>PK</i></th><th>nama</th><th>kelas</th></tr></thead>
+                <tbody>
+                  <tr class="highlight-row"><td>001</td><td>Andi</td><td>XI RPL</td></tr>
+                  <tr><td>002</td><td>Siti</td><td>XI RPL</td></tr>
+                  <tr><td>003</td><td>Bima</td><td>XI RPL</td></tr>
+                </tbody>
+              </table>
+              <div class="table-legend"><span><b class="legend-dot purple-dot"></b> Kolom / Field</span><span><b class="legend-dot green-dot"></b> Baris / Record</span><span><b class="legend-dot yellow-dot"></b> Primary Key</span></div>
+            </div>
+            <p class="demo-caption">Contoh sederhana tabel siswa. Data di atas hanya ilustrasi pembelajaran.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap types-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">JENIS-JENIS</div><h2>Mengenal Jenis <span>Database</span></h2></div>
+        <p>Database dapat memiliki model penyimpanan yang berbeda sesuai kebutuhan aplikasi.</p>
+      </div>
+      <div class="type-grid">
+        <article class="type-card"><div class="type-symbol">▦</div><h3>Relasional</h3><p>Data disimpan dalam tabel yang saling berhubungan menggunakan kunci.</p><small>Contoh: MySQL, PostgreSQL</small></article>
+        <article class="type-card"><div class="type-symbol orange">◈</div><h3>Dokumen</h3><p>Data disimpan sebagai dokumen, umumnya menggunakan format mirip JSON.</p><small>Contoh: MongoDB</small></article>
+        <article class="type-card"><div class="type-symbol green">⌁</div><h3>Key-Value</h3><p>Data disimpan sebagai pasangan kunci dan nilai untuk akses sederhana.</p><small>Contoh: Redis</small></article>
+        <article class="type-card"><div class="type-symbol blue">◎</div><h3>Graf</h3><p>Data dan hubungan antardata direpresentasikan sebagai simpul dan sisi.</p><small>Contoh: Neo4j</small></article>
+      </div>
+    </section>
+
+    <section class="relation-section">
+      <div class="section-wrap relation-layout">
+        <div><div class="eyebrow">HUBUNGAN ANTAR TABEL</div><h2>Data saling <span>terhubung.</span></h2><p>Relasi menghubungkan tabel agar informasi tidak perlu ditulis berulang kali. Hubungan biasanya dibuat menggunakan primary key dan foreign key.</p>
+          <ul class="check-list"><li><b>One to One (1:1)</b> — satu data berhubungan dengan satu data lain.</li><li><b>One to Many (1:N)</b> — satu data berhubungan dengan banyak data lain.</li><li><b>Many to Many (M:N)</b> — banyak data di satu tabel berhubungan dengan banyak data di tabel lain.</li></ul>
+        </div>
+        <div class="relation-art">
+          <div class="relation-table"><b>01</b><strong>SISWA</strong><small>id_siswa • nama</small><span>Primary Key</span></div>
+          <div class="relation-line"><span>1</span><i></i><span>N</span></div>
+          <div class="relation-table second"><b>02</b><strong>NILAI</strong><small>id_nilai • id_siswa</small><span>Foreign Key</span></div>
+          <div class="relation-caption">Satu siswa dapat memiliki banyak data nilai.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap sql-section" id="sql">
+      <div class="section-heading">
+        <div><div class="eyebrow">PRAKTIK DASAR</div><h2>Berkenalan dengan <span>SQL</span></h2></div>
+        <p>SQL (Structured Query Language) digunakan untuk berkomunikasi dengan database relasional.</p>
+      </div>
+      <div class="sql-workspace">
+        <div class="sql-tabs" role="tablist" aria-label="Contoh perintah SQL">
+          <button class="sql-tab active" data-tab="select" role="tab" aria-selected="true">SELECT</button>
+          <button class="sql-tab" data-tab="insert" role="tab" aria-selected="false">INSERT</button>
+          <button class="sql-tab" data-tab="update" role="tab" aria-selected="false">UPDATE</button>
+          <button class="sql-tab" data-tab="delete" role="tab" aria-selected="false">DELETE</button>
+        </div>
+        <div class="sql-content">
+          <div class="sql-info"><span class="sql-label">PERINTAH SQL</span><h3 id="sqlTitle">Menampilkan data</h3><p id="sqlDescription">SELECT digunakan untuk mengambil atau menampilkan data dari tabel.</p><button class="copy-button" id="copySql">Salin kode <span>⧉</span></button></div>
+          <pre class="code-panel"><code id="sqlCode"><span class="code-purple">SELECT</span> * <span class="code-purple">FROM</span> siswa;</code></pre>
+        </div>
+        <div class="sql-foot"><span><b class="status-dot"></b> Contoh kode untuk dipelajari</span><span>SQL • BASIC COMMANDS</span></div>
+      </div>
+      <div class="sql-extra-grid">
+        <div><b>CREATE</b><span>Membuat database atau tabel baru.</span></div>
+        <div><b>ALTER</b><span>Mengubah struktur tabel.</span></div>
+        <div><b>DROP</b><span>Menghapus database atau tabel.</span></div>
+        <div><b>WHERE</b><span>Memfilter data berdasarkan kondisi.</span></div>
+      </div>
+    </section>
+
+    <section class="normal-section">
+      <div class="section-wrap normal-layout">
+        <div><div class="eyebrow">DATA YANG LEBIH RAPI</div><h2>Dasar <span>Normalisasi</span></h2><p>Normalisasi adalah proses menyusun tabel database untuk mengurangi pengulangan data dan menjaga konsistensi.</p></div>
+        <div class="normal-steps">
+          <article><b>1NF</b><div><h3>First Normal Form</h3><p>Setiap kolom berisi nilai yang tunggal dan setiap baris dapat dibedakan.</p></div></article>
+          <article><b>2NF</b><div><h3>Second Normal Form</h3><p>Sudah memenuhi 1NF dan setiap atribut non-kunci bergantung pada seluruh primary key.</p></div></article>
+          <article><b>3NF</b><div><h3>Third Normal Form</h3><p>Sudah memenuhi 2NF dan tidak memiliki ketergantungan transitif pada atribut non-kunci.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    
+<section class="section-wrap quiz-section" id="kuis">
+  <div class="quiz-card">
+    <div class="quiz-copy">
+      <div class="eyebrow">UJI PEMAHAMAN</div>
+      <h2>Sudah paham<br><span>materinya?</span></h2>
+      <p>Jawab 10 pertanyaan berikut untuk menguji pemahamanmu tentang database.</p>
+      <div class="quiz-progress">
+        <span id="quizProgress"></span>
+      </div>
+      <small id="quizCount">PERTANYAAN 1 DARI 10</small>
+    </div>
+
+    <div class="quiz-question" id="quizArea">
+      <span class="question-number">QUESTION 01</span>
+      <h3>Apa fungsi utama primary key dalam sebuah tabel?</h3>
+
+      <div class="answers">
+        <button class="answer" data-answer="0">Mengurutkan data berdasarkan abjad</button>
+        <button class="answer" data-answer="1">Membedakan setiap record secara unik</button>
+        <button class="answer" data-answer="2">Menghapus data secara otomatis</button>
+      </div>
+
+      <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+      <button class="next-question" id="nextQuestion" disabled>
+        Soal berikutnya →
+      </button>
+    </div>
+  </div>
+</section>
+
+
+    <section class="section-wrap closing">
+
+    </section>
+  </main>
+
+  <footer><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#beranda"><span><b>Database</b><small>LEARNING • XI RPL</small></span></a><p>Media pembelajaran Database<br> rekayasa perangkat lunak</p><span>© <span id="year"></span></span></div></footer>
+  <div class="toast" id="toast" role="status">Kode berhasil disalin!</div>
+  <script src="script.js"></script>
+</body>
+</html>
